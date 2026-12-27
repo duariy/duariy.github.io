@@ -142,16 +142,17 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .map li:nth-child(1){left:22%;top:57%}.map li:nth-child(2){left:33%;top:20%}.map li:nth-child(3){left:73%;top:18%}.map li:nth-child(4){left:75%;top:56%}
 .map li:last-child::before{background:var(--focus)}
 
-.take{grid-area:take;display:grid;grid-template-columns:.8fr 1.2fr;gap:20px;align-items:start}
+.take{grid-area:take;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .take .paper{padding:20px 22px;min-height:178px}
 .take h2{font-size:28px;margin-bottom:8px}
-#about{grid-column:1/-1;transform:rotate(.6deg)}#about .paper{min-height:0}#about p{margin-top:6px;max-width:62ch}
-#resume{transform:rotate(2deg)}#contact{transform:rotate(-1deg)}
-#resume .paper{clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,2px 100%)}
+#about{grid-column:1/-1;transform:rotate(.6deg)}#about .paper{min-height:0}#about p{margin-top:6px;max-width:72ch}
+#highlights{transform:rotate(1.2deg)}#contact{transform:rotate(-1deg)}
+#highlights li{font-size:15px;line-height:1.4}#highlights li+li{margin-top:10px}#highlights b{display:block;font:500 19px/1.15 var(--display);margin-bottom:2px}
+#highlights .paper{padding-right:30px;clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,2px 100%)}
 #contact .paper{background:var(--blue);clip-path:var(--c3)}
 #contact li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;padding:4px 0}
-#contact a{color:inherit;overflow-wrap:anywhere}
-#contact li b{width:68px;font-weight:600}
+#contact li a{color:inherit;overflow-wrap:anywhere}
+#contact .acts{margin-top:10px}#contact li b{width:68px;font-weight:600}
 
 :target .paper{animation:nudge .5s}
 @keyframes nudge{40%{transform:translateY(-9px)}}
@@ -175,12 +176,19 @@ main{padding-top:80px}
 .page{padding:24px 20px}.page.r{padding-bottom:74px;background:linear-gradient(#7a5a3a44,#0000 26px),var(--paper)}.page.l{background:linear-gradient(0deg,#7a5a3a44,#0000 26px),var(--paper)}
 .page h2{font-size:33px}.pencil{width:240px}
 .deck{grid-template-columns:repeat(2,minmax(0,1fr))}.face{padding:16px 14px 12px}.face strong{font-size:21px}.take{grid-template-columns:1fr}.take .paper{min-height:0}.map li{font-size:13px}.map li b{font-size:18px}}
+/* bigger screens get a bigger table */
+@media(min-width:1400px){main,.rail ul{zoom:1.08}html{scroll-padding-top:104px}}
+@media(min-width:1500px){main,.rail ul{zoom:1.16}html{scroll-padding-top:111px}}
+@media(min-width:1600px){main,.rail ul{zoom:1.24}html{scroll-padding-top:119px}}
+@media(min-width:1700px){main,.rail ul{zoom:1.31}html{scroll-padding-top:126px}}
+@media(min-width:1850px){main,.rail ul{zoom:1.42}html{scroll-padding-top:136px}}
+@media(min-width:2000px){main,.rail ul{zoom:1.55}html{scroll-padding-top:149px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#again{display:none}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
-<nav class="rail" aria-label="Main"><ul><li><a href="#projects">Projects</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<nav class="rail" aria-label="Main"><ul><li><a href="#projects">Projects</a></li><li><a href="Dua-Riyasat-Resume.pdf">Resume</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 
 <!-- Pictures shared by the strip and the book -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -212,7 +220,7 @@ main{padding-top:80px}
 </div>
 
 <div class="low">
-<section class="trivia"><h2>Trivia, small projects</h2><p>Pick a card and flip it for the answer.</p><div class="deck" id="deck"></div></section>
+<section class="trivia"><h2>Small projects</h2><p>Pick a card and flip it for the answer.</p><div class="deck" id="deck"></div></section>
 
 <section class="obj receipt"><div class="paper"><h2>Skills</h2><div id="items"></div><p class="sum"><span>Items</span><span id="total"></span></p><svg viewBox="0 0 250 40" preserveAspectRatio="none" aria-hidden="true" fill="#25160f"><path d='M4.0 0h1.5v40h-2z'/><path d='M10.5 0h1.5v40h-2z'/><path d='M17.0 0h4v40h-2z'/><path d='M23.5 0h2.5v40h-2z'/><path d='M30.0 0h2.5v40h-2z'/><path d='M36.5 0h2.5v40h-2z'/><path d='M43.0 0h1.5v40h-2z'/><path d='M49.5 0h1.5v40h-2z'/><path d='M56.0 0h2.5v40h-2z'/><path d='M62.5 0h1.5v40h-2z'/><path d='M69.0 0h2.5v40h-2z'/><path d='M75.5 0h4v40h-2z'/><path d='M82.0 0h4v40h-2z'/><path d='M88.5 0h1.5v40h-2z'/><path d='M95.0 0h2.5v40h-2z'/><path d='M101.5 0h4v40h-2z'/><path d='M108.0 0h2.5v40h-2z'/><path d='M114.5 0h2.5v40h-2z'/><path d='M121.0 0h2.5v40h-2z'/><path d='M127.5 0h1.5v40h-2z'/><path d='M134.0 0h1.5v40h-2z'/><path d='M140.5 0h2.5v40h-2z'/><path d='M147.0 0h1.5v40h-2z'/><path d='M153.5 0h2.5v40h-2z'/><path d='M160.0 0h4v40h-2z'/><path d='M166.5 0h2.5v40h-2z'/><path d='M173.0 0h4v40h-2z'/><path d='M179.5 0h1.5v40h-2z'/><path d='M186.0 0h1.5v40h-2z'/><path d='M192.5 0h1.5v40h-2z'/><path d='M199.0 0h1.5v40h-2z'/><path d='M205.5 0h2.5v40h-2z'/><path d='M212.0 0h4v40h-2z'/><path d='M218.5 0h1.5v40h-2z'/><path d='M225.0 0h1.5v40h-2z'/><path d='M231.5 0h1.5v40h-2z'/><path d='M238.0 0h2.5v40h-2z'/><path d='M244.5 0h2.5v40h-2z'/></svg></div></section>
 
@@ -222,9 +230,9 @@ main{padding-top:80px}
 <ol><li><b>University of Alberta</b>Computing Science, Bioinformatics minor</li><li><b>NeuroCogniAI</b>AI Engineering Intern</li><li><b>Manulife</b>Technology Intern, Salesforce</li><li><b>Graduation</b>Around November 2027</li></ol></div></section>
 
 <div class="take">
-<section class="obj" id="about"><div class="paper"><h2>About me</h2><p>I study Computing Science at the University of Alberta with a minor in Bioinformatics. I’ve worked on enterprise technology at Manulife and healthcare AI at NeuroCogniAI. In my own projects I explore cybersecurity, bioinformatics and iOS development.</p></div></section>
-<section class="obj" id="resume"><div class="paper"><h2>Resume</h2><div class="acts"><a href="Dua-Riyasat-Resume.pdf">View resume</a></div></div></section>
-<section class="obj" id="contact"><div class="paper"><h2>Contact</h2><ul><li><b>Email</b><a href="mailto:driyasat@ualberta.ca">driyasat@ualberta.ca</a></li><li><b>LinkedIn</b><a href="https://www.linkedin.com/in/dua-riyasat/">dua-riyasat</a></li><li><b>GitHub</b><a href="https://github.com/duariy">duariy</a></li></ul></div></section>
+<section class="obj" id="about"><div class="paper"><h2>About me</h2><p>Hi, I’m Dua! I study Computing Science at the University of Alberta with a minor in Bioinformatics. I’ve worked on enterprise tech at Manulife and healthcare AI at NeuroCogniAI. Most of my projects start with something I ran into myself, like sneaky phishing links or trying to fit a walk and a fun drink into one study break. So I build something that makes it easier.</p></div></section>
+<section class="obj" id="highlights"><div class="paper"><h2>Highlights</h2><ul><li><b>Build Your Agent Challenge</b>Won at Manulife with my team for a Salesforce AI agent</li><li><b>Space Exploration Alberta Robotics</b>Co-led the software team working on a rover control system</li></ul></div></section>
+<section class="obj" id="contact"><div class="paper"><h2>Contact</h2><ul><li><b>Email</b><a href="mailto:driyasat@ualberta.ca">driyasat@ualberta.ca</a></li><li><b>LinkedIn</b><a href="https://www.linkedin.com/in/dua-riyasat/">dua-riyasat</a></li><li><b>GitHub</b><a href="https://github.com/duariy">duariy</a></li></ul><div class="acts"><a href="Dua-Riyasat-Resume.pdf">View resume</a></div></div></section>
 </div>
 </div>
 </main>
