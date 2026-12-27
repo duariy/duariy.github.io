@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>All projects | Dua Riyasat</title>
+<meta name="description" content="Every project by Dua Riyasat, searchable by name or technology.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&display=swap">
+<link rel="stylesheet" href="shared.css">
+<style>
+main{max-width:792px;margin:auto;padding:92px 16px 56px}
+.home{color:#f3e4cf;font-weight:600;text-underline-offset:4px;display:inline-block;padding:8px 0}.home:hover{color:var(--butter)}
+h1{font-size:clamp(44px,8vw,62px);color:#fff8ef;letter-spacing:-.015em;margin:4px 0 18px}
+.search{display:flex;align-items:center;gap:12px;padding:0 18px;background:var(--white);clip-path:var(--c5)}
+.search:focus-within{background:#fff;box-shadow:inset 0 0 0 3px var(--focus)}
+.search svg{flex:none;width:21px;height:21px}
+.search input{flex:1;font:inherit;font-size:18px;color:var(--ink);background:none;border:0;outline:0;padding:15px 0;appearance:none}
+.search input::placeholder{color:#75635a;opacity:1}.search input::-webkit-search-cancel-button{display:none}
+.search button{font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+#count{color:#f3e4cf;margin:12px 0 18px}
+#list{display:grid;gap:26px}
+#list>li{transform:rotate(-.35deg)}#list>li:nth-child(2n){transform:rotate(.35deg)}
+.project{padding:18px 18px 22px;background:var(--white)}
+.pic{height:310px;padding:20px 26px 0;background:var(--c);overflow:hidden}
+.pic img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0;box-shadow:0 0 0 1px #33201a22}
+.pic.photo{padding:0}.pic.photo img{object-position:50% 50%;box-shadow:none}
+.project h2{font-size:31px;margin:18px 0 6px}.project p{font-size:17px;max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 18px}
+.tags button{background:#f3e9dc;padding:6px 12px;font-size:15px;border-radius:3px}.tags button:hover{background:var(--butter)}.tags button[aria-pressed=true]{background:var(--butter);font-weight:600}
+.none{padding:30px 24px}.none button{font-weight:600;color:var(--rose);text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.more{color:#f3e4cf;margin-top:30px;text-align:center}.more a{color:var(--white);font-weight:600;text-underline-offset:3px}
+main :focus-visible{outline-offset:2px}main>a:focus-visible,.more a:focus-visible{outline-color:var(--butter)}.search input:focus-visible{outline:0}
+@media(max-width:640px){main{padding-top:84px}.pic{height:200px;padding:14px 16px 0}.project{padding:12px 12px 18px}.project h2{font-size:27px}}
+</style>
+</head>
+<body>
+<nav class="rail" aria-label="Main"><ul><li><a href="./#projects">Projects</a></li><li><a href="Dua-Riyasat-Resume.pdf">Resume</a></li><li><a href="./#contact">Contact</a></li></ul></nav>
+<main>
+<a class="home" href="./">← Back to the table</a>
+<h1>All projects</h1>
+<div class="obj"><form class="search" id="form" role="search">
+<svg viewBox="0 0 24 24" fill="none" stroke="#33201a" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg>
+<label class="sr" for="q">Search projects</label><input id="q" type="search" placeholder="Search name or technology" autocomplete="off" spellcheck="false"><button type="button" id="clear" hidden>Clear</button></form></div>
+<p id="count" role="status"></p>
+<ul id="list"></ul>
+<p class="more">See the code for all of these on my <a href="https://github.com/duariy">GitHub</a></p>
+</main>
+<script src="projects.js"></script>
+<script>
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+// Main projects and cards in the same shape. The words nobody sees (the problem, the tools, the question) still count in a search.
+const all=[...projects.map(p=>({...p,text:p.did,more:p.problem+' '+p.tools})),...trivia.map(t=>({...t,name:t.a,text:t.d,site:t.demo,demo:'',more:t.q}))].filter(p=>p.built);
+const flat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u2018\u2019]/g,"'");
+all.forEach(p=>p.find=flat([p.name,p.text,p.more,...p.tags].join(' ')));
+const go=(u,t,n)=>u?`<a href="${u}" aria-label="${t}: ${esc(n)}">${t}</a>`:'';
+function show(){
+ const q=$('q').value.trim(),words=flat(q).split(/\s+/).filter(Boolean),hits=all.filter(p=>words.every(w=>p.find.includes(w)));
+ $('clear').hidden=!q;
+ $('count').textContent=q?`${hits.length} of ${all.length} projects match`:`${all.length} projects`;
+ $('list').innerHTML=hits.map(p=>`<li class="obj"><article class="paper project" style="--c:${p.c}"><div class="pic${p.name==='Little Days'?' photo':''}"><img src="${p.image}" alt="${esc(p.alt)}" loading="lazy"></div><h2>${esc(p.name)}</h2><p>${esc(p.text)}</p><div class="tags">${p.tags.map(t=>`<button type="button" aria-pressed="${flat(t)===flat(q)}">${esc(t)}</button>`).join('')}</div><div class="acts">${go(p.site,'Try it',p.name)}${go(p.demo,'Demo',p.name)}${go(p.code,'Code',p.name)}</div></article></li>`).join('')||`<li class="obj"><div class="paper none"><p>Nothing matches “${esc(q)}”. Try something like Python, Salesforce or walk.</p><button type="button">Show all projects</button></div></li>`;
+ history.replaceState(null,'',q?'?q='+encodeURIComponent(q):location.pathname);
+}
+const set=(v,focus)=>{$('q').value=v;show();if(focus)$('q').focus()};
+$('q').addEventListener('input',show);
+$('form').addEventListener('submit',e=>e.preventDefault());
+$('clear').onclick=()=>set('',true);
+$('list').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=b.textContent;set(b.closest('.none')||b.getAttribute('aria-pressed')==='true'?'':t);scrollTo({top:0});$('q').focus({preventScroll:true})});
+$('q').value=new URLSearchParams(location.search).get('q')||'';show();
+</script>
+</body>
+</html>

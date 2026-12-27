@@ -8,38 +8,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&display=swap">
+<link rel="stylesheet" href="shared.css">
 <style>
-:root{color-scheme:light;--ink:#33201a;--paper:#fbf6ee;--white:#fffdf9;--pink:#f5c1cf;--rose:#b04a6b;--blue:#abcfea;--sage:#a9c09b;--butter:#f8e39a;--focus:#1f5687;
---display:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;
---c1:polygon(0% 0.7px,25% 0.9px,50% 1.5px,75% 0.7px,calc(100% - 0.8px) 0%,calc(100% - 0.9px) 25%,calc(100% - 0.3px) 50%,calc(100% - 0.8px) 75%,100% calc(100% - 1.0px),75% calc(100% - 1.3px),50% calc(100% - 0.2px),25% calc(100% - 0.5px),0.1px 100%,1.3px 75%,1.1px 50%,0.1px 25%);--c2:polygon(0% 2.0px,25% 1.9px,50% 1.3px,75% 1.2px,calc(100% - 0.3px) 0%,calc(100% - 0.0px) 25%,calc(100% - 1.1px) 50%,calc(100% - 0.1px) 75%,100% calc(100% - 0.4px),75% calc(100% - 0.5px),50% calc(100% - 0.1px),25% calc(100% - 0.9px),0.9px 100%,1.7px 75%,1.0px 50%,1.3px 25%);--c3:polygon(0% 0.8px,33% 1.1px,67% 0.7px,calc(100% - 0.4px) 0%,calc(100% - 1.6px) 33%,calc(100% - 1.6px) 67%,100% calc(100% - 1.3px),67% calc(100% - 1.1px),33% calc(100% - 0.5px),0.4px 100%,0.5px 67%,0.1px 33%);--c4:polygon(0% 1.8px,20% 1.0px,40% 2.0px,60% 0.9px,80% 2.3px,calc(100% - 2.0px) 0%,calc(100% - 0.0px) 20%,calc(100% - 0.5px) 40%,calc(100% - 2.2px) 60%,calc(100% - 1.1px) 80%,100% calc(100% - 2.4px),80% calc(100% - 1.0px),60% calc(100% - 0.2px),40% calc(100% - 1.5px),20% calc(100% - 1.9px),0.6px 100%,0.2px 80%,0.8px 60%,2.3px 40%,1.8px 20%);--c5:polygon(0% 0.2px,33% 0.3px,67% 0.1px,calc(100% - 0.1px) 0%,calc(100% - 1.1px) 33%,calc(100% - 0.2px) 67%,100% calc(100% - 0.8px),67% calc(100% - 0.6px),33% calc(100% - 0.3px),1.0px 100%,0.2px 67%,0.9px 33%);--zig:polygon(0 0,100% 0,100.0% calc(100% - 7px),95.5% calc(100% - 0px),90.9% calc(100% - 7px),86.4% calc(100% - 0px),81.8% calc(100% - 7px),77.3% calc(100% - 0px),72.7% calc(100% - 7px),68.2% calc(100% - 0px),63.6% calc(100% - 7px),59.1% calc(100% - 0px),54.5% calc(100% - 7px),50.0% calc(100% - 0px),45.5% calc(100% - 7px),40.9% calc(100% - 0px),36.4% calc(100% - 7px),31.8% calc(100% - 0px),27.3% calc(100% - 7px),22.7% calc(100% - 0px),18.2% calc(100% - 7px),13.6% calc(100% - 0px),9.1% calc(100% - 7px),4.5% calc(100% - 0px),0.0% calc(100% - 7px))}
-*{box-sizing:border-box;min-width:0}
-html{overflow-x:clip;scroll-padding-top:96px;background:#24130c}
-body{margin:0;color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;
-background:radial-gradient(900px 760px at 62% 330px,#ffc46b66,#ffb04d22 55%,#0000 75%),radial-gradient(120% 1500px at 55% 500px,#0000 45%,#0d050299 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1500' height='560'%3E%3Crect width='1500' height='560' fill='%2324130c'/%3E%3Cpath fill='%234a2b1b' d='M0 3.3L125 4.3L250 3.6L375 3.8L500 5.9L625 5.4L750 3.9L875 5.7L1000 3.6L1125 4.2L1250 5.6L1375 4.9L1500 3.3L1500 134.0L1375 135.9L1250 135.2L1125 136.3L1000 135.3L875 136.7L750 136.8L625 136.1L500 136.0L375 134.7L250 136.2L125 136.4L0 134.0Z'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='2.6' d='M0 22C300 22 1049 22 1209 12S1200 22 1500 22'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='1.9' d='M0 46C300 53 1049 46 1209 48S1200 39 1500 46'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='3.3' d='M0 70C300 64 1049 70 1209 64S1200 76 1500 70'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='2.0' d='M0 94C300 100 1049 94 1209 105S1200 88 1500 94'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='3.0' d='M0 118C300 112 1049 118 1209 122S1200 124 1500 118'/%3E%3Cpath fill='%2324130c' d='M1323 3l3 0l-1 134l-3 0z'/%3E%3Cpath fill='%23432617' d='M0 143.6L125 145.9L250 145.6L375 144.8L500 144.3L625 143.3L750 143.1L875 145.9L1000 143.7L1125 145.1L1250 143.8L1375 145.5L1500 143.6L1500 276.1L1375 277.0L1250 276.4L1125 274.2L1000 276.2L875 275.2L750 274.4L625 275.3L500 276.3L375 276.8L250 274.8L125 276.5L0 276.1Z'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='1.9' d='M0 162C300 154 536 162 696 144S1200 170 1500 162'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='2.6' d='M0 186C300 184 536 186 696 179S1200 188 1500 186'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='2.2' d='M0 210C300 203 536 210 696 203S1200 217 1500 210'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='3.5' d='M0 234C300 241 536 234 696 246S1200 227 1500 234'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='2.9' d='M0 258C300 261 536 258 696 271S1200 255 1500 258'/%3E%3Cpath fill='%2324130c' d='M860 143l3 0l-1 134l-3 0z'/%3E%3Cpath fill='%23512f1e' d='M0 283.4L125 283.1L250 283.1L375 285.7L500 285.1L625 285.9L750 283.1L875 284.9L1000 284.4L1125 285.2L1250 284.0L1375 286.0L1500 283.4L1500 415.4L1375 415.7L1250 414.4L1125 414.3L1000 414.9L875 415.9L750 414.3L625 414.6L500 414.9L375 414.8L250 414.3L125 414.8L0 415.4Z'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='2.7' d='M0 302C300 303 953 302 1113 293S1200 301 1500 302'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='2.7' d='M0 326C300 324 953 326 1113 319S1200 328 1500 326'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='1.7' d='M0 350C300 352 953 350 1113 352S1200 348 1500 350'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='3.5' d='M0 374C300 377 953 374 1113 382S1200 371 1500 374'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='3.0' d='M0 398C300 405 953 398 1113 415S1200 391 1500 398'/%3E%3Cpath fill='%2324130c' d='M605 283l3 0l-1 134l-3 0z'/%3E%3Cpath fill='%23472919' d='M0 425.2L125 424.7L250 424.3L375 425.5L500 423.3L625 425.3L750 423.1L875 424.8L1000 424.4L1125 423.7L1250 425.1L1375 424.5L1500 425.2L1500 554.2L1375 556.0L1250 554.3L1125 555.7L1000 555.0L875 554.3L750 556.5L625 556.4L500 555.0L375 556.1L250 557.0L125 556.2L0 554.2Z'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='3.1' d='M0 442C300 441 289 442 449 431S1200 443 1500 442'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='3.3' d='M0 466C300 473 289 466 449 468S1200 459 1500 466'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='2.7' d='M0 490C300 488 289 490 449 488S1200 492 1500 490'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='1.8' d='M0 514C300 511 289 514 449 516S1200 517 1500 514'/%3E%3Cpath fill='none' stroke='%232f190f' stroke-opacity='.55' stroke-width='3.2' d='M0 538C300 538 289 538 449 548S1200 538 1500 538'/%3E%3Cpath fill='%2324130c' d='M1203 423l3 0l-1 134l-3 0z'/%3E%3C/svg%3E") 50% 0/1500px 560px #432617}
-h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
-h1,h2,h3,.hand{font-family:var(--display);font-weight:500;line-height:1.08;font-optical-sizing:auto}
-button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-svg{display:block}
-:focus-visible{outline:3px solid var(--focus);outline-offset:-5px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.obj{position:relative;filter:drop-shadow(0 1px 0 #0005) drop-shadow(3px 9px 7px #0007)}
-.paper{background:var(--paper);clip-path:var(--c1)}
-/* yellow tape = something still to fill in */
-.tape{display:inline-block;background:var(--butter);color:var(--ink);font:600 13px/1.25 Figtree,system-ui,sans-serif;padding:4px 10px;clip-path:polygon(0 0,3px 20%,0 40%,3px 60%,0 80%,3px 100%,100% 100%,calc(100% - 3px) 80%,100% 60%,calc(100% - 3px) 40%,100% 20%,calc(100% - 3px) 0)}
-
-/* order rail: the links that never leave */
-.rail{position:fixed;inset:0 0 auto;z-index:20;height:14px;background:linear-gradient(#e2dcd2,#968c82);box-shadow:0 3px 8px #0008;pointer-events:none}
-.rail ul{display:flex;justify-content:flex-end;gap:10px;max-width:1272px;margin:auto;padding:0 16px}
-.rail li{filter:drop-shadow(2px 5px 4px #0008);pointer-events:auto;margin-top:5px}
-.rail li:nth-child(1){transform:rotate(-1.2deg)}.rail li:nth-child(3){transform:rotate(1.4deg)}
-.rail a{display:grid;place-items:center;height:54px;min-width:108px;padding:6px 16px 2px;font:500 20px/1.12 var(--display);color:var(--ink);text-decoration:none;background:var(--white);clip-path:var(--c5);transition:padding .15s,height .15s}
-.rail a:hover{height:60px;background:var(--butter)}
-
 main{max-width:1272px;margin:auto;padding:88px 16px 48px}
 .top{isolation:isolate;display:grid;grid-template-columns:310px 236px minmax(0,1fr);grid-template-areas:"line strip book" "cups strip book";grid-template-rows:auto 1fr;column-gap:30px}
 .line{grid-area:line;padding:2px 0 22px 4px}
 h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing:-.02em}
-
 .cups{grid-area:cups;position:relative;align-self:center;display:grid;grid-template-columns:1fr 1fr;gap:20px 14px;align-items:start}
 .cup{position:relative;width:100%;margin:auto}
 .cup:not(.wip){grid-column:1/-1;width:min(100%,232px)}
@@ -52,7 +26,6 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .tag h2{font-size:19px;line-height:1.12}
 .tag p{font-size:14px;margin-top:3px}
 .wip .tag{width:auto;margin:-22px 0 0;transform:rotate(1.5deg)}.wip .tag .paper{padding:9px 10px 8px 12px}.wip .tag h2{font-size:16px}
-
 .booth{grid-area:strip;transform:rotate(1.2deg);position:relative;width:236px;justify-self:center}
 .sign{position:relative;z-index:2}
 .sign .paper{background:var(--pink);clip-path:var(--c3);padding:12px 16px 24px;display:flex;align-items:center;justify-content:space-between}
@@ -75,7 +48,6 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .shot .tape{position:absolute;top:7px;right:-4px;transform:rotate(3deg);padding:3px 9px}
 .shot[aria-current=true]{outline:4px solid var(--ink);outline-offset:-1px}
 .shot:focus-visible{outline:4px solid var(--focus);outline-offset:1px}
-
 .bookbox{grid-area:book;transform:rotate(-.8deg);margin-top:34px;position:relative}
 .book{position:relative;background:var(--sage);padding:12px 13px 15px;clip-path:var(--c4)}
 .spread{display:grid;grid-template-columns:1fr 1fr;position:relative;perspective:1800px;min-height:520px;box-shadow:0 0 0 3px #e2d8c4}
@@ -90,10 +62,6 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .demo svg{position:absolute;inset:0;width:100%;height:100%}
 .demo img{position:relative;width:90%;height:auto;transform:rotate(-2deg);box-shadow:4px 6px 0 #33201a4d}
 .demo .tape{position:absolute;bottom:12px;left:12px;align-self:auto}
-.acts{display:flex;flex-wrap:wrap;gap:10px}
-.acts a{border:2px solid #b04a6b;padding:8px 14px;font-weight:600;font-size:15px;color:#fff;background:#b04a6b;text-decoration:none}
-.acts a:hover{background:#8f3754;border-color:#8f3754}
-.acts span{border:2px dashed #7b6a5c;padding:8px 14px;font-weight:600;font-size:15px;color:#5a493c}
 .turn{position:absolute;z-index:5;bottom:18px;left:13px;right:13px;display:flex;justify-content:space-between;align-items:center;padding:0 16px;pointer-events:none}
 .turn button{pointer-events:auto;font:500 20px/1.12 var(--display);min-height:44px;padding:0 10px}
 .turn button:hover{text-decoration:underline wavy 2px var(--rose);text-underline-offset:5px}
@@ -101,11 +69,11 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .leaf .page{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .leaf .page:last-child{transform:rotateY(180deg)}
 .pencil{position:absolute;width:330px;right:30px;boplattom:-46px;transform:rotate(5deg)}
-
 .low{display:grid;grid-template-columns:450px minmax(0,1fr);grid-template-areas:"trivia trivia" "receipt map" "receipt take";column-gap:48px;row-gap:30px;isolation:isolate;margin-top:60px;position:relative}
 .trivia{grid-area:trivia;margin-bottom:22px}
 .trivia>h2{color:var(--white);font-size:30px;margin:0 0 4px 6px}
 .trivia>p{color:#f3e4cf;margin-left:6px}
+.all{display:inline-block;margin-top:20px;padding:8px 0;color:var(--white);font:500 23px/1.2 var(--display);text-underline-offset:5px;text-decoration-thickness:1px}.all:hover{color:var(--butter)}
 .deck{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:20px}
 .card{height:248px;perspective:900px;transform:rotate(-1.4deg)}
 .card:nth-child(2n){transform:translateY(9px) rotate(1.1deg)}
@@ -123,7 +91,6 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .foot{display:flex;justify-content:space-between;align-self:stretch;margin-bottom:-10px}
 .foot a{display:flex;align-items:center;color:var(--rose)}
 .back button,.foot a{min-height:44px;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-
 .receipt{grid-area:receipt;transform:rotate(1.8deg);align-self:start;width:100%;max-width:450px;justify-self:center}
 .receipt .paper{background:var(--white);clip-path:var(--zig);padding:26px 22px 30px;font:14.5px/1.55 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 #items{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:12px}
@@ -132,7 +99,6 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .sum{display:flex;justify-content:space-between;gap:10px}
 .sum{border-top:2px dashed #8b7a6b;margin-top:11px;padding-top:9px;font-weight:700}
 .receipt svg{width:100%;height:40px;margin-top:14px}
-
 .map{grid-area:map;transform:rotate(-1.4deg)}
 .map .paper{height:410px;background:#dbe6d0;clip-path:var(--c2);position:relative}
 .map svg{position:absolute;inset:0;width:100%;height:100%}
@@ -142,7 +108,6 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .map li b{display:block;font:500 19px/1.12 var(--display);margin-bottom:4px}
 .map li:nth-child(1){left:22%;top:57%}.map li:nth-child(2){left:33%;top:20%}.map li:nth-child(3){left:73%;top:18%}.map li:nth-child(4){left:75%;top:56%}
 .map li:last-child::before{background:var(--focus)}
-
 .take{grid-area:take;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .take .paper{padding:20px 22px;min-height:178px}
 .take h2{font-size:28px;margin-bottom:8px}
@@ -154,12 +119,10 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 #contact li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;padding:4px 0}
 #contact li a{color:inherit;overflow-wrap:anywhere}
 #contact .acts{margin-top:10px}#contact li b{width:68px;font-weight:600}
-
 :target .paper{animation:nudge .5s}
 @keyframes nudge{40%{transform:translateY(-9px)}}
-
 /* sturdier thin strokes at small sizes */
-.rail a,.shot b,.tag h2,.page h3,.turn button,.face strong,.back .hand,.map li b{font-variation-settings:"opsz" 9}
+.shot b,.tag h2,.page h3,.turn button,.face strong,.back .hand,.map li b{font-variation-settings:"opsz" 9}
 @media(max-width:1120px){
 .top{grid-template-columns:236px minmax(0,1fr);grid-template-areas:"strip line" "strip cups" "book book"}
 .line{padding:14px 0 10px}
@@ -167,7 +130,6 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .deck{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 14px}}
 @media(max-width:820px){.deck{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){
-.rail ul{justify-content:center;gap:8px}.rail a{min-width:100px;padding-inline:10px}
 main{padding-top:80px}
 .top{grid-template-columns:200px minmax(0,1fr);grid-template-areas:"line line" "strip cups" "book book";column-gap:4px;row-gap:22px}
 .line{padding:4px 0 0}h1{font-size:min(62px,16vw);text-align:center;white-space:nowrap}
@@ -179,19 +141,10 @@ main{padding-top:80px}
 .page h2{font-size:33px}.pencil{width:240px}
 .deck{grid-template-columns:repeat(2,minmax(0,1fr))}.face{padding:16px 14px 12px}.card{height:272px}.face strong{font-size:21px}.take{grid-template-columns:1fr}.take .paper{min-height:0}.map li{font-size:13px}.map li b{font-size:18px}}
 /* bigger screens get a bigger table */
-@media(min-width:1400px){main,.rail ul{zoom:1.08}html{scroll-padding-top:104px}}
-@media(min-width:1500px){main,.rail ul{zoom:1.16}html{scroll-padding-top:111px}}
-@media(min-width:1600px){main,.rail ul{zoom:1.24}html{scroll-padding-top:119px}}
-@media(min-width:1700px){main,.rail ul{zoom:1.31}html{scroll-padding-top:126px}}
-@media(min-width:1850px){main,.rail ul{zoom:1.42}html{scroll-padding-top:136px}}
-@media(min-width:2000px){main,.rail ul{zoom:1.55}html{scroll-padding-top:149px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#again{display:none}}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
 <nav class="rail" aria-label="Main"><ul><li><a href="#projects">Projects</a></li><li><a href="Dua-Riyasat-Resume.pdf">Resume</a></li><li><a href="#contact">Contact</a></li></ul></nav>
-
 <!-- Pictures shared by the strip and the book -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <g id="curtain" fill="#000" fill-opacity=".1"><path d="M8 0h15l-3 140H5zM44 0h13l2 140H42zM82 0h16l-3 140H80zM120 0h13l3 140h-17zM154 0h12l-2 140h-13z"/></g>
@@ -200,19 +153,15 @@ main{padding-top:80px}
 <symbol id="p2" viewBox="0 8 176 104" preserveAspectRatio="xMidYMid slice"><use href="#curtain"/><g transform="translate(-2 -10)"><path d='M4 97V43' stroke='#33201a' stroke-width='4'/><path d='M18 93V47' stroke='#33201a' stroke-width='4'/><path d='M32 84V56' stroke='#33201a' stroke-width='4'/><path d='M46 70V70' stroke='#33201a' stroke-width='4'/><path d='M60 57V83' stroke='#33201a' stroke-width='4'/><path d='M74 47V93' stroke='#33201a' stroke-width='4'/><path d='M88 43V97' stroke='#33201a' stroke-width='4'/><path d='M102 46V94' stroke='#33201a' stroke-width='4'/><path d='M116 56V84' stroke='#33201a' stroke-width='4'/><path d='M130 69V71' stroke='#33201a' stroke-width='4'/><path d='M144 82V58' stroke='#33201a' stroke-width='4'/><path d='M158 93V47' stroke='#33201a' stroke-width='4'/><path d='M172 97V43' stroke='#33201a' stroke-width='4'/><path d='M4 97L11 96L18 93L25 89L32 84L39 77L46 70L53 63L60 57L67 51L74 47L81 44L88 43L95 44L102 46L109 50L116 56L123 62L130 69L137 76L144 82L151 88L158 93L165 96L172 97' fill='none' stroke='#fffdf7' stroke-width='11'/><path d='M4 43L11 44L18 47L25 51L32 56L39 63L46 70L53 77L60 83L67 89L74 93L81 96L88 97L95 96L102 94L109 90L116 84L123 78L130 71L137 64L144 58L151 52L158 47L165 44L172 43' fill='none' stroke='#f8e39a' stroke-width='11'/></g></symbol>
 <symbol id="p3" viewBox="0 8 176 104" preserveAspectRatio="xMidYMid slice"><use href="#curtain"/><path d="M26 25l42-5 40 6 42-5 1 72-42 5-40-6-42 5z" fill="#33201a" fill-opacity=".3" transform="translate(4 5)"/><path d="M26 25l42-5 1 72-42 5z" fill="#fffdf9"/><path d="M68 20l40 6 1 72-40-6z" fill="#f1e6d6"/><path d="M108 26l42-5 1 72-42 5z" fill="#fffdf9"/><path d="M26 76l20-5 26 9 0 12-3 0-42 5z" fill="#abcfea"/><path d="M48 62C42 40 66 32 88 36S134 38 132 58 112 84 88 80 52 78 48 62z" fill="none" stroke="#b04a6b" stroke-width="3.5" stroke-dasharray="7 5"/><path d="M42 57l11-1 1 11-11 1z" fill="#33201a"/><path d="M118 46l26-1-3 28-20 1z" fill="#f5c1cf"/><path d="M115 40l32-1 0 7-32 1z" fill="#6b4230"/></symbol>
 </defs></svg>
-
 <main>
 <div class="top">
 <header class="line"><h1>Dua Riyasat</h1></header>
-
 <section class="booth" id="projects" aria-label="Projects">
 <div class="sign"><div class="paper"><h2>Projects</h2><button id="again" type="button">Print again</button></div></div>
 <div class="chute"><div class="strip" id="strip"></div></div>
 </section>
-
 <section class="cups" id="cups" aria-label="Certifications">
 </section>
-
 <section class="bookbox" aria-label="Project case studies">
 <div class="obj"><div class="book" id="book"><div class="spread" id="spread"></div>
 <div class="turn"><button type="button" id="prev">← Back</button><button type="button" id="next">Next project →</button></div></div></div>
@@ -220,17 +169,13 @@ main{padding-top:80px}
 <p class="sr" role="status" id="say"></p>
 </section>
 </div>
-
 <div class="low">
-<section class="trivia"><h2>More projects</h2><p>Pick a card and flip it for the answer.</p><div class="deck" id="deck"></div></section>
-
+<section class="trivia"><h2>More projects</h2><p>Pick a card and flip it for the answer.</p><div class="deck" id="deck"></div><p><a class="all" href="projects.html">All projects →</a></p></section>
 <section class="obj receipt"><div class="paper"><h2>Skills</h2><div id="items"></div><p class="sum"><span>Items</span><span id="total"></span></p><svg viewBox="0 0 250 40" preserveAspectRatio="none" aria-hidden="true" fill="#25160f"><path d='M4.0 0h1.5v40h-2z'/><path d='M10.5 0h1.5v40h-2z'/><path d='M17.0 0h4v40h-2z'/><path d='M23.5 0h2.5v40h-2z'/><path d='M30.0 0h2.5v40h-2z'/><path d='M36.5 0h2.5v40h-2z'/><path d='M43.0 0h1.5v40h-2z'/><path d='M49.5 0h1.5v40h-2z'/><path d='M56.0 0h2.5v40h-2z'/><path d='M62.5 0h1.5v40h-2z'/><path d='M69.0 0h2.5v40h-2z'/><path d='M75.5 0h4v40h-2z'/><path d='M82.0 0h4v40h-2z'/><path d='M88.5 0h1.5v40h-2z'/><path d='M95.0 0h2.5v40h-2z'/><path d='M101.5 0h4v40h-2z'/><path d='M108.0 0h2.5v40h-2z'/><path d='M114.5 0h2.5v40h-2z'/><path d='M121.0 0h2.5v40h-2z'/><path d='M127.5 0h1.5v40h-2z'/><path d='M134.0 0h1.5v40h-2z'/><path d='M140.5 0h2.5v40h-2z'/><path d='M147.0 0h1.5v40h-2z'/><path d='M153.5 0h2.5v40h-2z'/><path d='M160.0 0h4v40h-2z'/><path d='M166.5 0h2.5v40h-2z'/><path d='M173.0 0h4v40h-2z'/><path d='M179.5 0h1.5v40h-2z'/><path d='M186.0 0h1.5v40h-2z'/><path d='M192.5 0h1.5v40h-2z'/><path d='M199.0 0h1.5v40h-2z'/><path d='M205.5 0h2.5v40h-2z'/><path d='M212.0 0h4v40h-2z'/><path d='M218.5 0h1.5v40h-2z'/><path d='M225.0 0h1.5v40h-2z'/><path d='M231.5 0h1.5v40h-2z'/><path d='M238.0 0h2.5v40h-2z'/><path d='M244.5 0h2.5v40h-2z'/></svg></div></section>
-
 <section class="obj map"><div class="paper">
 <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 86L14 91 30 88 44 96 62 92 78 97 80 100H0z" fill="#abcfea"/><path d="M70 0L74 10 88 15 100 30V0z" fill="#f5c1cf"/><path d="M25 0h25v100H25zM75 0h25v100H75z" fill="#33201a" fill-opacity=".045"/><path d="M22 60C6 58 2 24 33 23.5C46 25 58 19 73 21S97 20 97 36 95 59 75 59" fill="none" stroke="#b04a6b" stroke-width="5" stroke-dasharray="11 9" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
 <h2>The walk so far</h2>
 <ol><li><b>University of Alberta</b>Computing Science, Bioinformatics minor</li><li><b>NeuroCogniAI</b>AI Engineering Intern</li><li><b>Manulife</b>Technology Intern, Salesforce</li><li><b>Graduation</b>Around November 2027</li></ol></div></section>
-
 <div class="take">
 <section class="obj" id="about"><div class="paper"><h2>About me</h2><p>Hi, I’m Dua! I study Computing Science at the University of Alberta with a minor in Bioinformatics. I’ve worked on enterprise tech at Manulife and healthcare AI at NeuroCogniAI. Most of my projects start with something I ran into myself, like sneaky phishing links or trying to fit a walk and a fun drink into one study break. So I build the tool I wish I had.</p><p>Right now I’m studying for my AWS and Salesforce certifications and working on more small projects.</p></div></section>
 <section class="obj" id="highlights"><div class="paper"><h2>Highlights</h2><ul><li><b>Build Your Agent Challenge</b>Won at Manulife with my team for a Salesforce AI agent</li><li><b>Space Exploration Alberta Robotics</b>Co-led the software team working on a rover control system</li></ul></div></section>
@@ -238,27 +183,16 @@ main{padding-top:80px}
 </div>
 </div>
 </main>
-
+<script src="projects.js"></script>
 <script>
 {
 /* ---------- Edit your content here ---------- */
-// built:true removes the "Not built yet" tape. demo and code become real links once they are filled in. image (with alt, its description) replaces the drawing in the book, and thumb replaces it in the strip.
-const projects=[
- {name:'Suspicious link checker',short:'Link checker',c:'#f5c1cf',built:true,problem:'Phishing links are sneaky because they look almost right. Sometimes it\u2019s just one swapped letter. I learned how to spot them while studying for Security+ but most people never get taught that. So I made a tool that points them out and tells you why.',did:'A Chrome extension that flags risky links and explains why.',tools:'JavaScript, HTML, CSS and Chrome\u2019s extension tools (Manifest V3).',demo:'images/link-checker-demo.mp4',code:'https://github.com/duariy/link-checker',thumb:'images/link-checker-small.png',image:'images/link-checker.png',alt:'The extension\u2019s results: 9 of 15 links to watch out for. The first is paypa1.com, marked Risky because it is made to look like paypal.'},
- {name:'Coffee chat tracker',c:'#abcfea',built:true,problem:'When there\u2019s already a lot to keep organized, it\u2019s hard to stay on top of networking. But it\u2019s as necessary as it is hard. So I used what I learned at Manulife and while studying for my Salesforce Platform Administrator certification to build one place for the people I connect with on LinkedIn and anything I want to remember about them.',did:'A Salesforce app called Coffee Chats for contacts, notes, follow-ups and job applications.',tools:'Salesforce: custom objects, a flow, a formula field, a validation rule and a permission set.',demo:'images/coffee-chats-demo.mp4',code:'https://github.com/duariy/coffee-chats',thumb:'images/coffee-chats-small.png',image:'images/coffee-chats.png',alt:'A chat in the app with a made-up contact, Elena Novak: its status, date, the question to ask and what was learned'},
- {name:'Gene explainer',c:'#a9c09b',built:true,problem:'I had never properly studied biology before my first bioinformatics course, so all the new symbols and facts felt like an overload. There are great websites that explain them but they can be hard to find if you don’t know they exist. So I picked out the ones I knew had what I needed and brought their information together in one place.',did:'A website that finds human genes by question, sorts out confusing nicknames and shows how strong the evidence is.',tools:'JavaScript, HTML, CSS and Python, with data from public gene databases like ClinGen and UniProt.',site:'https://duariy.github.io/gene-explainer/',demo:'images/gene-explainer-demo.mp4',code:'https://github.com/duariy/gene-explainer',thumb:'images/gene-explainer-small.png',image:'images/gene-explainer.png',alt:'Expert reviews for the gene ANK2: one disease link is marked Definitive and two are marked Disputed'},
- {name:'Caf\u00e9 walk planner',c:'#dcb999',built:true,problem:'Two things get me through study breaks: a walk around the city to decompress and a fun drink. I wanted one app that could plan both, so I made one that finds a caf\u00e9 and builds a walk around it to fit my break.',did:'An iPhone app that offers up to three looped walks past nearby caf\u00e9s, for a 30, 45 or 60 minute break.',tools:'Swift, SwiftUI and MapKit (Apple Maps), built in Xcode.',demo:'images/cafe-walk-demo.mp4',code:'https://github.com/duariy/cafe-walk',thumb:'images/cafe-walk-small.jpg',image:'images/cafe-walk.jpg',alt:'Caf\u00e9 Walk on an iPhone, with a loop from the start, past Ace Coffee Roasters and along the river valley'}];
+// Projects and cards are in projects.js
 // passed:false shows "In progress" on a cup that is only half poured. Set it to true once you pass.
 const certs=[
  {name:'CompTIA Security+',passed:true,drink:'#9db87c',foam:'#bfd3a0',art:'#f3f7e4',dish:'#f5c1cf'},
  {name:'AWS Cloud Practitioner',passed:false,drink:'#6b3a1e',foam:'#a9713f',art:'#f3dfc0',dish:'#abcfea'},
  {name:'Salesforce Platform Administrator',passed:false,drink:'#4a2614',foam:'#7d4a28',art:'#e9c99c',dish:'#a9c09b'}];
-// built:true removes the tape from a card. image (with alt) adds a picture to its back. code and demo add links to its GitHub page and the working app.
-const trivia=[
- {q:'What does a DNA sequence look like in motion?',a:'DNA visualizer',d:'Turns a DNA sequence into a colourful animation with basic stats.',c:'#a9c09b'},
- {q:'Who watches a wishlist so you don\u2019t have to?',a:'Price drop watcher',d:'Checks your wishlist and emails you when a price falls.',c:'#f5c1cf'},
- {q:'Which book gets you from one mood to another?',a:'Next Chapter',built:true,code:'https://github.com/duariy/next-chapter',demo:'https://duariy.github.io/next-chapter/',image:'images/next-chapter.jpg',alt:'Three book covers along a ribbon that rises from stuck to comforted',d:'Finds a path of books from one mood to another.',c:'#abcfea'},
- {q:'How does a day out become a photobooth strip?',a:'Little Days',built:true,code:'https://github.com/duariy/little-days',demo:'https://duariy.github.io/little-days/',image:'images/little-days.jpg',alt:'Two black and white photobooth strips on a wooden table',d:'Turns a day out into a photobooth strip to post.',c:'#a9c09b'}];
 // Two receipt columns.
 const skills=[
  {'Salesforce and platforms':['Salesforce admin','Profiles, permissions','User access','UAT','MuleSoft','Odaseva'],
@@ -267,13 +201,10 @@ const skills=[
   'Testing and ML':['Copado Robotic Testing','Xray','TensorFlow','PyTorch','Matplotlib','Jupyter Notebooks'],
   'Mobile and dev tools':['SwiftUI','MapKit','Xcode','Android Studio','Chrome Manifest V3','Figma']}];
 /* -------------------------------------------- */
-
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)'),small=matchMedia('(max-width:640px)');
 const curtain=`<svg aria-hidden="true" viewBox="0 8 176 104" preserveAspectRatio="xMidYMid slice"><use href="#curtain"/></svg>`;
 const pic=i=>`<svg aria-hidden="true"><use href="#p${i}"/></svg>`,todo=p=>p.built?'':'<span class="tape">Not built yet</span>';
-
 $('strip').innerHTML=projects.map((p,i)=>`<button type="button" class="shot" style="--c:${p.c}" data-i="${i}" aria-label="Open ${p.name} in the book${p.built?'':', not built yet'}">${p.thumb?`<span class="pic">${curtain}<img src="${p.thumb}" alt=""></span>`:pic(i)}${todo(p)}<b>${p.short||p.name}</b></button>`).join('');
-
 $('cups').insertAdjacentHTML('beforeend',certs.map(c=>`<div class="cup${c.passed?'':' wip'}"><svg viewBox="0 0 300 300" aria-hidden="true">
 <path d="M272.3 160.7L271.6 166.2L271.1 173.7L270.3 179.8L268.7 188.1L267.5 193.8L264.3 202.6L262.6 206.0L258.6 214.8L255.9 220.6L253.2 225.5L249.5 230.2L244.3 236.9L239.0 243.2L235.7 246.4L229.5 252.5L224.2 257.0L218.2 261.6L212.3 264.6L206.9 267.7L202.2 270.2L193.5 273.7L188.4 275.7L180.4 278.2L173.9 279.8L167.8 280.9L159.0 281.4L152.0 282.1L147.8 281.9L139.1 281.8L133.1 280.9L124.4 279.5L117.5 277.6L111.9 275.7L104.9 273.6L98.8 270.9L93.8 268.6L85.4 263.9L80.9 260.8L75.8 257.2L69.2 251.3L66.1 248.5L59.9 242.5L55.8 237.0L50.9 230.7L47.0 224.9L43.9 220.6L41.3 214.8L37.4 207.5L34.6 199.9L32.5 192.9L31.1 186.0L29.9 181.8L28.7 174.7L28.2 166.5L28.0 158.8L28.3 153.7L28.6 144.9L29.4 140.2L31.5 130.8L33.2 125.4L35.1 118.9L38.1 112.3L41.2 104.7L43.4 100.2L47.5 93.9L51.9 87.9L55.7 82.7L61.0 76.1L64.4 73.1L69.2 68.7L76.2 62.5L81.1 59.4L86.0 56.0L94.5 51.7L100.3 48.9L104.8 46.9L113.0 43.9L118.5 42.1L124.4 40.5L131.3 39.4L138.7 38.7L146.6 38.1L153.0 38.1L160.5 38.7L166.4 39.0L174.7 40.5L182.2 42.2L188.8 44.5L195.1 46.4L201.9 49.7L206.5 51.5L212.3 54.7L219.8 60.3L223.9 62.7L229.1 67.5L235.8 73.4L240.4 78.4L244.3 82.4L247.5 87.1L253.2 94.4L256.8 101.6L259.7 106.1L262.5 112.5L264.2 118.1L266.3 124.4L268.9 132.5L270.0 139.5L270.9 145.0L272.2 154.2Z" fill="#0007" transform="translate(7 13)"/><path d="M272.3 160.7L271.6 166.2L271.1 173.7L270.3 179.8L268.7 188.1L267.5 193.8L264.3 202.6L262.6 206.0L258.6 214.8L255.9 220.6L253.2 225.5L249.5 230.2L244.3 236.9L239.0 243.2L235.7 246.4L229.5 252.5L224.2 257.0L218.2 261.6L212.3 264.6L206.9 267.7L202.2 270.2L193.5 273.7L188.4 275.7L180.4 278.2L173.9 279.8L167.8 280.9L159.0 281.4L152.0 282.1L147.8 281.9L139.1 281.8L133.1 280.9L124.4 279.5L117.5 277.6L111.9 275.7L104.9 273.6L98.8 270.9L93.8 268.6L85.4 263.9L80.9 260.8L75.8 257.2L69.2 251.3L66.1 248.5L59.9 242.5L55.8 237.0L50.9 230.7L47.0 224.9L43.9 220.6L41.3 214.8L37.4 207.5L34.6 199.9L32.5 192.9L31.1 186.0L29.9 181.8L28.7 174.7L28.2 166.5L28.0 158.8L28.3 153.7L28.6 144.9L29.4 140.2L31.5 130.8L33.2 125.4L35.1 118.9L38.1 112.3L41.2 104.7L43.4 100.2L47.5 93.9L51.9 87.9L55.7 82.7L61.0 76.1L64.4 73.1L69.2 68.7L76.2 62.5L81.1 59.4L86.0 56.0L94.5 51.7L100.3 48.9L104.8 46.9L113.0 43.9L118.5 42.1L124.4 40.5L131.3 39.4L138.7 38.7L146.6 38.1L153.0 38.1L160.5 38.7L166.4 39.0L174.7 40.5L182.2 42.2L188.8 44.5L195.1 46.4L201.9 49.7L206.5 51.5L212.3 54.7L219.8 60.3L223.9 62.7L229.1 67.5L235.8 73.4L240.4 78.4L244.3 82.4L247.5 87.1L253.2 94.4L256.8 101.6L259.7 106.1L262.5 112.5L264.2 118.1L266.3 124.4L268.9 132.5L270.0 139.5L270.9 145.0L272.2 154.2Z" fill="${c.dish}"/><path d="M241.8 161.4L242.1 165.0L241.3 172.7L240.1 178.6L238.4 185.4L236.1 191.7L234.0 198.1L231.7 202.3L227.6 209.4L224.9 213.2L220.2 219.0L215.4 224.9L211.2 229.0L206.3 232.7L201.2 236.5L194.7 240.6L191.1 242.5L183.8 245.7L177.5 247.8L171.1 249.8L165.4 250.9L158.8 251.5L152.5 251.7L147.3 251.9L142.0 251.6L133.6 250.6L128.5 249.7L121.1 247.2L115.0 245.1L109.6 242.6L102.6 238.9L97.9 236.0L92.3 231.3L88.1 228.2L84.4 224.4L80.6 220.1L76.0 214.3L72.2 209.5L68.7 203.1L65.3 196.1L62.9 190.0L61.5 184.3L59.8 178.9L58.9 174.3L58.3 167.5L58.0 161.1L58.5 153.2L59.1 145.8L60.0 140.8L61.6 135.1L63.7 128.1L65.6 123.2L68.7 117.5L71.8 112.1L74.8 106.7L79.1 101.0L84.6 95.7L89.5 90.4L92.1 88.2L98.4 83.9L105.4 79.7L109.6 77.1L116.2 74.4L123.0 71.9L128.1 70.9L134.4 69.4L139.5 68.9L146.9 68.3L153.0 68.0L159.5 68.6L166.2 69.5L173.1 70.9L180.0 72.8L185.1 75.1L189.3 76.6L196.8 80.7L201.0 83.6L207.1 87.8L211.8 91.8L216.6 96.8L220.2 100.1L225.4 106.9L227.0 110.1L230.8 116.2L234.0 123.0L236.3 128.7L238.2 133.3L240.1 141.0L241.0 146.8L241.6 152.7Z" fill="#33201a" fill-opacity=".1"/>
 <path d="M214 118l36-30 22 5 9 21-10 19-44 18z" fill="#0004" transform="translate(4 8)"/><path d="M212 116l37-30 23 5 9 21-10 20-46 19-4-14 38-18 5-9-4-8-9-1-33 27z" fill="#fffdf7"/>
@@ -281,17 +212,14 @@ $('cups').insertAdjacentHTML('beforeend',certs.map(c=>`<div class="cup${c.passed
 ${c.passed?`<g fill="${c.art}"><path d="M150 206l-6-16-22-8-10-18 24 6 8 8-2-16-22-10-6-18 24 10 6 10 0-16-12-14 4-14 12 10 8 10 9-12 12-8 3 14-12 15-1 15 8-10 23-9-6 18-22 10-2 15 8-8 24-6-10 18-22 8z"/></g>
 <g class="steam"><path d="M112 140c-16-20 14-32 0-54s10-30 2-46"/><path d="M150 128c-16-22 16-34 2-58s12-32 2-52"/><path d="M190 142c-14-20 14-30 2-50s10-28 2-42"/></g>`:''}</svg>
 <div class="obj tag"><div class="paper"><h2>${c.name}</h2><p>${c.passed?'Certified':'In progress'}</p></div></div></div>`).join(''));
-
 $('items').innerHTML=skills.map(col=>`<div>${Object.entries(col).map(([g,l])=>`<h3>${g}</h3><ul>${l.map(s=>`<li>${s}</li>`).join('')}</ul>`).join('')}</div>`).join('');
 $('total').textContent=skills.flatMap(c=>Object.values(c).flat()).length;
-
 $('deck').innerHTML=trivia.map((t,i)=>`<div class="card" style="--c:${t.c}"><div class="in"><button type="button" class="face"><strong>${t.q}</strong><small>Flip for the answer</small></button><div class="face back" inert><div>${t.image?`<img src="${t.image}" alt="${t.alt}" width="488" height="240">`:''}${t.built?'':'<span class="tape">Not built yet</span>'}<p class="hand" style="font-size:21px;margin:8px 0 5px;line-height:1.1">${t.a}</p><p>${t.d}</p></div><div class="foot"><button type="button"${t.demo?' aria-label="Flip back">Back':'>Flip back'}</button>${t.demo?`<a href="${t.demo}" aria-label="Try ${t.a}">Try it</a>`:''}${t.code?`<a href="${t.code}" aria-label="${t.a} code on GitHub">Code</a>`:''}</div></div></div></div>`).join('');
 $('deck').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  const box=b.closest('.in'),on=box.classList.toggle('on'),[f,k]=box.children;
  f.inert=on;k.inert=!on;(on?k.querySelector('button'):f).focus({preventScroll:true});
 });
-
 /* The book */
 const link=(u,t)=>u?`<a href="${u}">${t}</a>`:`<span>${t}: to add</span>`;
 const left=i=>{const p=projects[i];return `<div class="page l">${todo(p)}<h2>${p.name}</h2><div><h3>The problem</h3><p>${p.problem}</p></div><div><h3>${p.built?'What I built':'What I\u2019m building'}</h3><p>${p.did}</p></div></div>`};
@@ -316,7 +244,6 @@ $('strip').addEventListener('click',e=>{const b=e.target.closest('.shot');if(!b)
  const r=$('book').getBoundingClientRect();if(r.top<0||r.top>innerHeight*.55)scrollTo({top:scrollY+r.top-90,behavior:calm.matches?'auto':'smooth'})});
 $('prev').onclick=()=>{open(now-1);if(!now)$('next').focus()};
 $('next').onclick=()=>open((now+1)%projects.length);
-
 /* The strip prints on load. Without motion it is simply there. */
 const booth=$('projects'),print=()=>{booth.classList.remove('print');void booth.offsetWidth;booth.classList.add('print')};
 print();$('again').onclick=print;
