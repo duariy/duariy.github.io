@@ -250,7 +250,7 @@ const trivia=[
  {q:'What does a DNA sequence look like in motion?',a:'DNA visualizer',d:'Turns a DNA sequence into a colourful animation with basic stats.',c:'#a9c09b'},
  {q:'Who watches a wishlist so you don\u2019t have to?',a:'Price drop watcher',d:'Checks your wishlist and emails you when a price falls.',c:'#f5c1cf'},
  {q:'Which book fits the mood you\u2019re in?',a:'Next read',d:'Suggests a book based on your mood and past favourites.',c:'#abcfea'},
- {q:'How does a day out become a photobooth strip?',a:'Little Days',built:true,code:'https://github.com/duariy/little-days',demo:'https://duariy.github.io/little-days/',image:'images/little-days.png',alt:'The Little Days home page',d:'Turns a day out into a photobooth strip to post.',c:'#a9c09b'}];
+ {q:'How does a day out become a photobooth strip?',a:'Little Days',built:true,code:'https://github.com/duariy/little-days',demo:'https://duariy.github.io/little-days/',image:'images/little-days.jpg',alt:'Two black and white photobooth strips on a wooden table',d:'Turns a day out into a photobooth strip to post.',c:'#a9c09b'}];
 // Two receipt columns.
 const skills=[
  {'Salesforce and platforms':['Salesforce admin','Profiles, permissions','User access','UAT','MuleSoft','Odaseva'],
@@ -276,7 +276,7 @@ ${c.passed?`<g fill="${c.art}"><path d="M150 206l-6-16-22-8-10-18 24 6 8 8-2-16-
 $('items').innerHTML=skills.map(col=>`<div>${Object.entries(col).map(([g,l])=>`<h3>${g}</h3><ul>${l.map(s=>`<li>${s}</li>`).join('')}</ul>`).join('')}</div>`).join('');
 $('total').textContent=skills.flatMap(c=>Object.values(c).flat()).length;
 
-$('deck').innerHTML=trivia.map((t,i)=>`<div class="card" style="--c:${t.c}"><div class="in"><button type="button" class="face"><strong>${t.q}</strong><small>Flip for the answer</small></button><div class="face back" inert><div>${t.image?`<img src="${t.image}" alt="${t.alt}" width="806" height="254">`:''}${t.built?'':'<span class="tape">Not built yet</span>'}<p class="hand" style="font-size:21px;margin:8px 0 5px;line-height:1.1">${t.a}</p><p>${t.d}</p></div><div class="foot"><button type="button"${t.demo?' aria-label="Flip back">Back':'>Flip back'}</button>${t.demo?`<a href="${t.demo}" aria-label="Try ${t.a}">Try it</a>`:''}${t.code?`<a href="${t.code}" aria-label="${t.a} code on GitHub">Code</a>`:''}</div></div></div></div>`).join('');
+$('deck').innerHTML=trivia.map((t,i)=>`<div class="card" style="--c:${t.c}"><div class="in"><button type="button" class="face"><strong>${t.q}</strong><small>Flip for the answer</small></button><div class="face back" inert><div>${t.image?`<img src="${t.image}" alt="${t.alt}" width="488" height="240">`:''}${t.built?'':'<span class="tape">Not built yet</span>'}<p class="hand" style="font-size:21px;margin:8px 0 5px;line-height:1.1">${t.a}</p><p>${t.d}</p></div><div class="foot"><button type="button"${t.demo?' aria-label="Flip back">Back':'>Flip back'}</button>${t.demo?`<a href="${t.demo}" aria-label="Try ${t.a}">Try it</a>`:''}${t.code?`<a href="${t.code}" aria-label="${t.a} code on GitHub">Code</a>`:''}</div></div></div></div>`).join('');
 $('deck').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  const box=b.closest('.in'),on=box.classList.toggle('on'),[f,k]=box.children;
