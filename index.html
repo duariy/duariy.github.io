@@ -145,6 +145,7 @@ h1{font-size:84px;font-style:italic;line-height:.92;color:#fff8ef;letter-spacing
 .take{grid-area:take;display:grid;grid-template-columns:.8fr 1.2fr;gap:20px;align-items:start}
 .take .paper{padding:20px 22px;min-height:178px}
 .take h2{font-size:28px;margin-bottom:8px}
+#about{grid-column:1/-1;transform:rotate(.6deg)}#about .paper{min-height:0}#about p{margin-top:6px;max-width:62ch}
 #resume{transform:rotate(2deg)}#contact{transform:rotate(-1deg)}
 #resume .paper{clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,2px 100%)}
 #contact .paper{background:var(--blue);clip-path:var(--c3)}
@@ -221,6 +222,7 @@ main{padding-top:80px}
 <ol><li><b>University of Alberta</b>Computing Science, Bioinformatics minor</li><li><b>NeuroCogniAI</b>AI Engineering Intern</li><li><b>Manulife</b>Technology Intern, Salesforce</li><li><b>Graduation</b>Around November 2027</li></ol></div></section>
 
 <div class="take">
+<section class="obj" id="about"><div class="paper"><h2>About me</h2><p>I study Computing Science at the University of Alberta with a minor in Bioinformatics. I’ve worked on enterprise technology at Manulife and healthcare AI at NeuroCogniAI. In my own projects I explore cybersecurity, bioinformatics and iOS development.</p></div></section>
 <section class="obj" id="resume"><div class="paper"><h2>Resume</h2><div class="acts"><a href="Dua-Riyasat-Resume.pdf">View resume</a></div></div></section>
 <section class="obj" id="contact"><div class="paper"><h2>Contact</h2><ul><li><b>Email</b><a href="mailto:driyasat@ualberta.ca">driyasat@ualberta.ca</a></li><li><b>LinkedIn</b><a href="https://www.linkedin.com/in/dua-riyasat/">dua-riyasat</a></li><li><b>GitHub</b><a href="https://github.com/duariy">duariy</a></li></ul></div></section>
 </div>
@@ -252,9 +254,10 @@ const trivia=[
 // Two receipt columns.
 const skills=[
  {'Salesforce and platforms':['Salesforce admin','Profiles, permissions','User access','UAT','MuleSoft','Odaseva'],
-  'Programming and data':['Python','SQL','Java','C/C++','JavaScript','R','MATLAB','Pandas','NumPy','scikit-learn','Power BI','Tableau']},
+  'Programming and data':['Python','SQL','Java','C/C++','JavaScript','HTML/CSS','Swift','R','MATLAB','Pandas','NumPy','scikit-learn','Power BI','Tableau']},
  {'Cloud and development':['Microsoft Azure','Terraform','REST APIs','Flask','FastAPI','Git/GitHub','Docker','Firebase','Google Cloud'],
-  'Testing and ML':['Copado Robotic Testing','Xray','TensorFlow','PyTorch','Matplotlib','Jupyter Notebooks']}];
+  'Testing and ML':['Copado Robotic Testing','Xray','TensorFlow','PyTorch','Matplotlib','Jupyter Notebooks'],
+  'Mobile and dev tools':['SwiftUI','MapKit','Xcode','Android Studio','Chrome Manifest V3','Figma']}];
 /* -------------------------------------------- */
 
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)'),small=matchMedia('(max-width:640px)');
